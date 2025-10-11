@@ -182,3 +182,36 @@ h1{
 button{
   cursor: pointer;
 }
+
+.add-ingredient button:hover{
+  background-color: rgb(51, 45, 45);
+}
+
+.btn button:hover{
+  background-color: rgb(202, 100, 12);
+}
+
+/* CSS for ingredient items */
+
+
+.ingredient-item li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  /* list-style: none; removes the bullet */
+}
+
+.ingredient-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+}
+
+.ingredient-item button:hover {
+  color: rgb(15, 15, 15);
+}

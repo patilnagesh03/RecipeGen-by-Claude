@@ -38,7 +38,7 @@ app.post("/api/recipe", async (req, res) => {
           )}. Please give me a recipe you'd recommend I make!`,
         },
       ],
-      max_tokens: 700,
+      max_tokens: 700, 
     });
 
     const recipe =
