@@ -1,77 +1,77 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #FAFAF8;
+  background-color: #fafaf8;
   font-family: Inter, sans-serif;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
     monospace;
 }
 
-header{
+header {
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 11px;
   height: 80px;
   background-color: white;
-  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0.06)
+  box-shadow: 0px 1px 3px 0px rgba(0, 0, 0, 0.1),
+    0px 1px 2px 0px rgba(0, 0, 0, 0.06);
 }
 
-header img{
+header img {
   width: 50px;
 }
 
-header h3{
+header h3 {
   letter-spacing: 1.5px;
   font-weight: 500;
 }
 
-.add-ingredient{
+.add-ingredient {
   display: flex;
   justify-content: center;
   padding: 40px 10px 10px;
   gap: 12px;
 }
 
-.add-ingredient input{
+.add-ingredient input {
   flex: 1;
   min-width: 150px;
   max-width: 400px;
-  border: 1px solid #D1D5DB;
+  border: 1px solid #d1d5db;
   border-radius: 5px;
   height: 30px;
   padding-left: 8px;
 }
 
-.add-ingredient button{
+.add-ingredient button {
   background-color: black;
-  color: white; 
+  color: white;
   border: none;
   border-radius: 5px;
   padding: 10px 10px;
   font-size: 0.8rem;
 }
 
-.add-ingredient button::before{
+.add-ingredient button::before {
   content: "+";
   margin-right: 5px;
 }
 
-.main{
+.main {
   display: flex;
   justify-content: center;
   /* align-items: center; */
-  
 }
 
-.display-ingredients{
+.display-ingredients {
   flex: 1;
   min-width: 250px;
   max-width: 550px;
@@ -79,42 +79,43 @@ header h3{
   max-height: fit-content;
   border-radius: 7px;
   margin-top: 20px;
-  border-bottom: 1.5px solid #D1D5DB;
-  border-radius:0;
+  border-bottom: 1.5px solid #d1d5db;
+  border-radius: 0;
   box-shadow: 1px 1px 1px 1px #d1d5dbdf;
 }
 
-.display-ingredients ul li{
+.display-ingredients ul li {
   text-transform: capitalize;
   font-size: 1.2rem;
   line-height: 40px;
 }
 
-h1{
+h1 {
   text-align: center;
   font-weight: 600;
-  font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+  font-family: "Gill Sans", "Gill Sans MT", "Trebuchet MS", sans-serif;
   text-transform: uppercase;
   margin-top: 40px;
 }
-.container{
+.container {
   display: flex;
   justify-content: center;
+  margin-top: 40px;
+  
 }
-.recipe-generator{
-  display:flex;
+.recipe-generator {
+  display: flex;
   justify-content: center;
   align-items: center;
-  border:1px solid #D1D5DB;
+  border: 1px solid #d1d5db;
   gap: 50px;
   background-color: #f5f3f3;
   flex: 1;
   max-width: 550px;
   border-radius: 5px;
-  margin-top:20px;
 }
 
-.recipe-generator button{
+.recipe-generator button {
   box-shadow: 1px 1px 1.5px rgb(25, 25, 25);
   width: 120px;
   height: 35px;
@@ -126,25 +127,24 @@ h1{
   font-size: medium;
 }
 
-
 .suggested-recipe-container {
-    color: #475467;
-    line-height: 28px;
-    font-size: 1.125rem;
-    font-weight: 400;
+  color: #475467;
+  line-height: 28px;
+  font-size: 1.125rem;
+  font-weight: 400;
 }
 
-.suggested-recipe-container ul li, .suggested-recipe-container ol li {
-    margin-bottom: 8px;
+.suggested-recipe-container ul li,
+.suggested-recipe-container ol li {
+  margin-bottom: 8px;
 }
 
-.display-recipe{
+.display-recipe {
   border: 1px solid black;
   padding: 35px 20px;
   margin-top: 40px;
   background-color: white;
 }
-
 
 /* CSS FOR GENERATE RECIPE MESSAGE */
 .message-box {
@@ -153,6 +153,7 @@ h1{
   align-items: center;
   height: 40vh;
   background-color: #fafafa;
+  margin-top: -60px;
 }
 
 .suggest-generate-recipe {
@@ -179,20 +180,19 @@ h1{
   margin: 0;
 }
 
-button{
+button {
   cursor: pointer;
 }
 
-.add-ingredient button:hover{
+.add-ingredient button:hover {
   background-color: rgb(51, 45, 45);
 }
 
-.btn button:hover{
+.btn button:hover {
   background-color: rgb(202, 100, 12);
 }
 
 /* CSS for ingredient items */
-
 
 .ingredient-item li {
   display: flex;
@@ -201,7 +201,8 @@ button{
   padding: 4px 8px;
   border: 1px solid #ccc;
   border-radius: 4px;
-  /* list-style: none; removes the bullet */
+  width: 400px;
+  margin-left: 30px;
 }
 
 .ingredient-item button {
@@ -210,8 +211,31 @@ button{
   cursor: pointer;
   color: #888;
   font-size: 16px;
+  /* display: inline-block;
+  justify-items: end; */
 }
 
 .ingredient-item button:hover {
   color: rgb(15, 15, 15);
+}
+
+/* CSS for Audio ingredients */
+.Audio-ingredients {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.Audio-ingredients button {
+  background-color: black;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  height: 40px;
+  width: 546px;
+  margin-left: 0px;
 }
